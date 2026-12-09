@@ -1,5 +1,5 @@
 import { InlineSvgPreviewComponent } from './InlineSvgPreviewComponent'
-import styled, { css } from 'styled-components'
+import { css, styled } from 'styled-components'
 import { PreviewLayoutKey, PreviewProps } from 'sanity'
 
 const Container = styled.div`

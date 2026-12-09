@@ -1,5 +1,5 @@
 import DOMPurify from 'isomorphic-dompurify'
-import styled from 'styled-components'
+import { styled } from 'styled-components'
 import { CSSProperties } from 'react'
 
 const InlineSvgPreview = styled.div`

@@ -1,6 +1,6 @@
 import { ChangeEvent, useEffect, useRef } from 'react'
 import { set, StringInputProps, unset } from 'sanity'
-import styled, { css } from 'styled-components'
+import { css, styled } from 'styled-components'
 import DOMPurify from 'isomorphic-dompurify'
 import { ThemeProvider, usePrefersDark, useTheme } from '@sanity/ui'
 

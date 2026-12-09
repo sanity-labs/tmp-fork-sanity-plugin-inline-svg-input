@@ -1,6 +1,6 @@
 # Sanity Plugin Inline SVG Input [![npm version](https://badge.fury.io/js/@starefossen%2Fsanity-plugin-inline-svg-input.svg)](https://badge.fury.io/js/@starefossen%2Fsanity-plugin-inline-svg-input) [![Sanity Exchange](https://img.shields.io/badge/sanity-exchange-green)](https://www.sanity.io/plugins/sanity-plugin-inline-svg-input)
 
-**Sanity Studio v3** plugin to upload and preview inline SVGs.
+**Sanity Studio v6 and v7** plugin to upload and preview inline SVGs.
 
 - [Simple and easy to use](#usage)
 - Safe SVG sanitization with [dompurify](https://github.com/cure53/DOMPurify)
@@ -148,7 +148,7 @@ To customize the preview component, you can either:
 
 ```tsx
 import { InlineSvgPreviewComponent } from '@starefossen/sanity-plugin-inline-svg-input'
-import styled from 'styled-components'
+import { styled } from 'styled-components'
 
 const StyledInlineSvg = styled(InlineSvgPreviewComponent)`
   // ...
